@@ -4,7 +4,7 @@
 
 ---
 
-## 0. 前置条件（建议）
+## 0. 前置条件
 
 - **Node.js**：建议 `>= 18`（`server.mjs` 使用内置 `fetch`）
 - **npm**：与 Node 配套
@@ -13,7 +13,7 @@
 
 ---
 
-## 1. 环境变量配置（必做）
+## 1. 环境变量配置
 
 项目通过根目录的 `env.local` 读取配置（`server.mjs` 会同时读取 `env.example` 与 `env.local`，并以 `env.local` 覆盖）。
 
@@ -36,15 +36,9 @@ DIFY_DEFAULT_USER=demo-user
 # ---- LiveTalking（可选）----
 LIVETALKING_BASE=http://127.0.0.1:8010
 ```
-
-提示：
-
-- **不要把真实 `DIFY_API_KEY` 提交到公开仓库**
-- 如你只验证 UI/ASR，可暂时不配 Dify；但点“发送/对话”会报缺少 Key
-
 ---
 
-## 2. 启动方式 A：一键演示（推荐）
+## 2. 启动方式 A：一键演示
 
 该方式只启动 Node 服务端（它会自动托管 `DigitalOrderingTool/build/` 的前端构建产物），适合演示与联调。
 
@@ -67,7 +61,7 @@ npm run dev
 
 - `http://127.0.0.1:8787`
 
-### 2.3 快速自检（推荐）
+### 2.3 快速自检
 
 新开一个终端：
 
@@ -79,7 +73,7 @@ curl -sS http://127.0.0.1:8787/api/health
 
 ---
 
-## 3. 启动方式 B：前后端分离开发（热更新）
+## 3. 启动方式 B：前后端分离开发
 
 该方式适合前端开发调试：Vite 在 `3000` 提供热更新，API 仍由 Node（8787）提供。
 
@@ -149,7 +143,7 @@ python3 app.py --transport webrtc --model wav2lip --avatar_id my_custom_avatar -
 
 ---
 
-## 5. Dify 联调验证（建议用 curl）
+## 5. Dify 联调验证
 
 ### 5.1 非流式（收集流后返回 JSON）
 
@@ -184,7 +178,7 @@ curl -sS http://127.0.0.1:8787/api/menu | head -n 60
 
 ---
 
-## 7. 常见提示与排障（高频）
+## 7. 常见提示与排障
 
 ### 7.1 数字人有画面没声音
 
@@ -209,7 +203,7 @@ curl -sS http://127.0.0.1:8787/api/menu | head -n 60
 
 ---
 
-## 8. 构建前端（需要时）
+## 8. 构建前端
 
 当你修改了 `DigitalOrderingTool/` 前端并希望用“方式 A（单端口）”演示最新 UI，可执行构建：
 
