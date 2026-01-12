@@ -47,7 +47,7 @@ LIVETALKING_BASE=http://127.0.0.1:8010
 打开终端执行：
 
 ```bash
-cd /digital_demo
+cd ./digital_demo
 npm run dev
 ```
 
@@ -208,7 +208,7 @@ curl -sS http://127.0.0.1:8787/api/menu | head -n 60
 当你修改了 `DigitalOrderingTool/` 前端并希望用“方式 A（单端口）”演示最新 UI，可执行构建：
 
 ```bash
-cd /Users/xuan/Downloads/digital_demo/DigitalOrderingTool
+cd ./digital_demo/DigitalOrderingTool
 npm run build
 ```
 
