@@ -1,0 +1,64 @@
+# Environment files
+env.local
+.env.local
+.env
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+*.log
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+**/.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+livetalking.log
+
+# Models and large files
+models/
+pretrained/
+*.pth
+*.pkl
+
+# Video files (large)
+# *.mp4  # Commented out - include if needed
+
+# Temporary files
+tmp*
+trial*/
+workspace/log_ngp.txt
+
+# Data directories (may contain large files)
+# Exclude specific large data but keep structure
+LiveTalking/data/avatars/*/face_imgs/
+LiveTalking/data/avatars/*/full_imgs/
+LiveTalking/.venv/
+LiveTalking/.github/
+
+# Keep example files
+!env.example
+
